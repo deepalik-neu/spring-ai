@@ -1,1 +1,2 @@
 org.springframework.ai.vectorstore.azure.autoconfigure.AzureVectorStoreAutoConfiguration
+org.springframework.ai.vectorstore.azure.autoconfigure.AzureVectorStoreHealthAutoConfiguration
